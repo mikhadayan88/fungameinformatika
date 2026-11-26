@@ -119,7 +119,7 @@
                 STBHINNEKA QUIZ RACE
             </h1>
             <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto">
-                Balapan kecerdasan IT untuk siswa/i, Jawab <b>15 pertanyaan dasar komputer</b> dalam waktu <b>250 detik</b> secepat dan setepat mungkin menuju garis finis.
+                Balapan kecerdasan IT untuk siswa/i, Jawab <b>15 pertanyaan dasar komputer</b> dalam waktu <b>100 detik</b> secepat dan setepat mungkin menuju garis finis.
             </p>
         </div>
 
@@ -153,7 +153,7 @@
                 <div class="text-xs font-mono text-cyber-gold uppercase tracking-wider mb-1">Untuk Siswa/i SMA</div>
                 <h2 class="text-2xl font-extrabold text-white mb-2">Masuk Sebagai Siswa/i (HP)</h2>
                 <p class="text-slate-400 text-sm leading-relaxed">
-                    Masukkan kode room 4 karakter, pilih avatar favoritmu, dan taklukkan 15 soal acak dasar komputer dalam 250 detik!
+                    Masukkan kode room 4 karakter, pilih avatar favoritmu, dan taklukkan 15 soal acak dasar komputer dalam 100 detik!
                 </p>
                 <div class="mt-5 inline-flex items-center gap-2 text-cyber-gold font-bold text-sm">
                     Join Kuis Balapan <span>→</span>
@@ -177,7 +177,7 @@
                             LOBBY MENUNGGU
                         </span>
                     </h1>
-                    <p id="host-conn-indicator" class="text-xs text-emerald-400 font-mono">🟢 Online • Terhubung ke FunGameInformatika • 100 Bank Soal (15 Acak / 250d)</p>
+                    <p id="host-conn-indicator" class="text-xs text-emerald-400 font-mono">🟢 Online • Terhubung ke FunGameInformatika • 100 Bank Soal (15 Acak / 100d)</p>
                 </div>
             </div>
 
@@ -186,13 +186,13 @@
                 <!-- Timer Hitung Mundur 250 Detik di Layar Proyektor -->
                 <div id="host-timer-box" class="hidden px-3.5 py-2 rounded-xl bg-slate-950 border-2 border-cyber-cyan/60 flex items-center gap-2 transition-colors">
                     <span class="text-xs text-slate-400 font-mono">⏱️ SISA WAKTU:</span>
-                    <span id="host-timer-display" class="text-xl sm:text-2xl font-black text-cyber-cyan font-mono">250d (04:10)</span>
+                    <span id="host-timer-display" class="text-xl sm:text-2xl font-black text-cyber-cyan font-mono">100d (01:40)</span>
                 </div>
 
                 <div class="px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 flex items-center gap-2">
                     <span class="text-xs text-slate-400 font-mono">PESERTA:</span>
                     <span id="host-player-count" class="text-xl sm:text-2xl font-extrabold text-cyber-cyan font-mono">0</span>
-                    <span class="text-xs text-slate-500 font-mono">/ 250</span>
+                    <span class="text-xs text-slate-500 font-mono">/ 100</span>
                 </div>
 
                 <button onclick="openTestPlayerTab()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-xs sm:text-sm transition flex items-center gap-1.5 cursor-pointer" title="Buka tab simulasi HP siswa untuk tes koneksi">
@@ -225,7 +225,7 @@
                 
                 <!-- Overlay Hitung Mundur 3.. 2.. 1.. GO! -->
                 <div id="countdown-overlay" class="hidden absolute inset-0 z-30 bg-slate-950/90 backdrop-blur-md flex flex-col items-center justify-center">
-                    <div class="text-cyber-cyan font-mono text-lg uppercase tracking-widest mb-2">15 Soal Dasar Komputer (Waktu 250 Detik) Siap Muncul di HP!</div>
+                    <div class="text-cyber-cyan font-mono text-lg uppercase tracking-widest mb-2">15 Soal Dasar Komputer (Waktu 100 Detik) Siap Muncul di HP!</div>
                     <div id="countdown-number" class="text-8xl sm:text-9xl font-black text-white animate-bounce">3</div>
                 </div>
 
@@ -250,7 +250,7 @@
                     <div class="flex items-center justify-between mb-3">
                         <h2 class="text-base sm:text-lg font-bold text-white flex items-center gap-2">
                             <span>👥 Siswa/i yang Sudah Bergabung</span>
-                            <span class="text-xs font-normal text-slate-400">(Setiap siswa/i mendapat 15 soal acak dari 100 bank soal IT • Waktu 250 detik)</span>
+                            <span class="text-xs font-normal text-slate-400">(Setiap siswa/i mendapat 15 soal acak dari 100 bank soal IT • Waktu 100 detik)</span>
                         </h2>
                         <button onclick="clearAllPlayers()" class="text-xs text-slate-400 hover:text-rose-400 font-mono underline cursor-pointer">
                             Kosongkan Lobby
@@ -396,7 +396,7 @@
             <div class="w-full p-4 rounded-2xl bg-slate-950 border border-slate-800 text-left text-xs text-slate-300 space-y-1.5">
                 <div class="font-bold text-cyber-cyan">⚡ Aturan Balapan Kuis:</div>
                 <div>• Kamu akan mendapat <b>15 pertanyaan acak</b> seputar dasar komputer & teknologi.</div>
-                <div>• Batas waktu pengerjaan kuis adalah <b>250 detik (04:10)</b>.</div>
+                <div>• Batas waktu pengerjaan kuis adalah <b>100 detik (01:40)</b>.</div>
                 <div>• Semakin banyak jawaban benar & semakin cepat selesai = <b>Juara Panggung!</b></div>
             </div>
         </div>
@@ -412,8 +412,8 @@
                         <span class="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">Sisa Waktu Kuis</span>
                     </div>
                     <div class="flex items-baseline gap-1.5">
-                        <span id="player-timer-seconds" class="font-mono font-black text-2xl text-cyber-cyan">250d</span>
-                        <span id="player-timer-clock" class="font-mono font-bold text-sm text-slate-400">(04:10)</span>
+                        <span id="player-timer-seconds" class="font-mono font-black text-2xl text-cyber-cyan">100d</span>
+                        <span id="player-timer-clock" class="font-mono font-bold text-sm text-slate-400">(01:40)</span>
                     </div>
                 </div>
                 <!-- Progress Bar Waktu Menyusut -->
@@ -508,7 +508,7 @@
         };
 
         const TOTAL_QUESTIONS_PER_PLAYER = 15;
-        const QUIZ_DURATION_SECONDS = 250;
+        const QUIZ_DURATION_SECONDS = 100;
 
         let app, auth, db;
         let currentUser = null;
@@ -540,7 +540,7 @@
 
                 isCloudConnected = true;
                 dot.className = 'w-3 h-3 rounded-full bg-emerald-400 animate-pulse shrink-0';
-                text.innerHTML = `<span class="text-emerald-400 font-bold">🟢 Online • Terhubung ke fungameinformatika</span> (100 Bank Soal • 250 Detik)`;
+                text.innerHTML = `<span class="text-emerald-400 font-bold">🟢 Online • Terhubung ke fungameinformatika</span> (100 Bank Soal • 100 Detik)`;
                 return true;
             } catch (err) {
                 console.error("Firebase Auth/Init Error:", err);
@@ -735,7 +735,7 @@
         let isBotActive = false;
         let hostTimerInterval = null;
 
-        // State Player (Kuis 15 Soal Acak + Timer 250 Detik)
+        // State Player (Kuis 15 Soal Acak + Timer 100 Detik)
         let myPlayerId = null;
         let myPlayerName = '';
         let myAvatar = AVATARS[0];
@@ -749,7 +749,7 @@
         let myFinishDurationMs = null;
         let playerTimerInterval = null;
 
-        // Helper format detik -> "250d (04:10)"
+        // Helper format detik -> "100d (01:40)"
         function formatClockMMSS(sec) {
             const s = Math.max(0, Math.ceil(sec));
             const mins = String(Math.floor(s / 60)).padStart(2, '0');
@@ -1280,7 +1280,7 @@
             }, 2200);
         };
 
-        // -------------------- 9. LOGIKA PLAYER (HP SISWA - 15 SOAL ACAK + TIMER 250 DETIK) --------------------
+        // -------------------- 9. LOGIKA PLAYER (HP SISWA - 15 SOAL ACAK + TIMER 100 DETIK) --------------------
         function renderAvatarSelector() {
             const container = document.getElementById('avatar-selector');
             container.innerHTML = AVATARS.map((av, idx) => `
@@ -1392,7 +1392,7 @@
             updatePlayerTimerUI(QUIZ_DURATION_SECONDS);
         }
 
-        // Timer Hitung Mundur 250 Detik di HP Siswa
+        // Timer Hitung Mundur 100 Detik di HP Siswa
         function startPlayerTimerLoop() {
             if (playerTimerInterval) clearInterval(playerTimerInterval);
             let lastBeepSec = -1;
@@ -1417,7 +1417,7 @@
                     playTimerTickWarning();
                 }
 
-                // Waktu 250 detik habis!
+                // Waktu 100 detik habis!
                 if (remaining <= 0) {
                     clearInterval(playerTimerInterval);
                     handlePlayerTimeUp();
@@ -1425,7 +1425,7 @@
             };
 
             tickTimer();
-            playerTimerInterval = setInterval(tickTimer, 250);
+            playerTimerInterval = setInterval(tickTimer, 100);
         }
 
         function updatePlayerTimerUI(remainingSeconds) {
@@ -1484,7 +1484,7 @@
             }
 
             document.getElementById('finish-main-title').textContent = 'WAKTU HABIS! ⏰';
-            document.getElementById('finish-sub-title').textContent = 'Batas waktu 250 detik telah berakhir';
+            document.getElementById('finish-sub-title').textContent = 'Batas waktu 100 detik telah berakhir';
             switchPlayerSubView('finish');
         }
 
